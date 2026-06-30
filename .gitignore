@@ -1,0 +1,13 @@
+
+__pycache__/
+*.pyc
+
+
+src/app/node_modules/
+src/app/build/
+
+#MongoDBdata(generated at runtime by Docker volume)
+src/db/
+
+
+.env
